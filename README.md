@@ -7,9 +7,9 @@
 原生Android LLM聊天客户端，核心改动是**多Agent群聊**
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
-[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2026.12-4285F4.svg)](https://developer.android.com/jetpack/compose)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1.13.1-4285F4.svg)](https://developer.android.com/jetpack/compose)
 [![minSdk](https://img.shields.io/badge/minSdk-26-7B61FF.svg)](https://developer.android.com/about/versions/oreo)
-[![targetSdk](https://img.shields.io/badge/targetSdk-37-7B61FF.svg)](https://developer.android.com/about/versions/17)
+[![targetSdk](https://img.shields.io/badge/targetSdk-35-7B61FF.svg)](https://developer.android.com/about/versions/15)
 
 Fork自[rikkahub/rikkahub](https://github.com/rikkahub/rikkahub)，兼容导入rikkahub备份文件
 

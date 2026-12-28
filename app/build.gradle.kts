@@ -32,8 +32,8 @@ android {
         applicationId = "com.re.rikkahub.DCarter"
         minSdk = 26
         targetSdk = 35
-        versionCode = 261228002
-        versionName = "2.5.0"
+        versionCode = 261228003
+        versionName = "DCv3.5.0-beta"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
