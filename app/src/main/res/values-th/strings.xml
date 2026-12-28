@@ -7,7 +7,7 @@
   <string name="about_page_version">เวอร์ชัน</string>
   <string name="about_page_website">เว็บไซต์</string>
   <string name="add">เพิ่ม</string>
-  <string name="app_name">RikkaHub</string>
+  <string name="app_name">Rikkahub-DC</string>
   <string name="asr_button_content_description">การรู้จำเสียงพูด</string>
   <string name="asr_button_stop">หยุด</string>
   <string name="assistant_page_image_url">URL รูปภาพ</string>
@@ -326,10 +326,6 @@
   <string name="deep_thinking">การคิดเชิงลึก</string>
   <string name="deep_thinking_seconds">ใช้เวลาคิด %1$.1f วินาที</string>
   <string name="delete">ลบ</string>
-  <string name="donate_page_afdian_desc">สำหรับผู้ใช้ 🇨🇳</string>
-  <string name="donate_page_donation_methods">ช่องทางการบริจาค</string>
-  <string name="donate_page_kofi_desc">สำหรับผู้ใช้ทั่วโลก</string>
-  <string name="donate_page_sponsor_list">รายชื่อผู้สนับสนุน</string>
   <string name="extensions_page_prompts">พรอมต์</string>
   <string name="extensions_page_prompts_desc">จัดการและใช้พรอมต์ที่กำหนดเอง</string>
   <string name="extensions_page_quick_messages_desc">จัดการเทมเพลตข้อความด่วนที่แชร์</string>

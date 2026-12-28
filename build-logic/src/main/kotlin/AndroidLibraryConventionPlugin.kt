@@ -1,3 +1,7 @@
+/**
+ * Original work Copyright (c) rikkahub
+ * Modified work Copyright (c) 2026  director_Carter
+ */
 import com.android.build.api.dsl.LibraryExtension
 import org.gradle.api.JavaVersion
 import org.gradle.api.Plugin
@@ -17,6 +21,8 @@ class AndroidLibraryConventionPlugin : Plugin<Project> {
                     minorApiLevel = 2
                 }
             }
+            buildToolsVersion = "36.0.0"
+            ndkVersion = "30.0.14904198"
 
             defaultConfig {
                 minSdk = 26

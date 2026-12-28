@@ -1,0 +1,58 @@
+RikkaHub (DCarter 改版) 第三方依赖许可清单
+==========================================
+
+本项目基于 RikkaHub（AGPL-3.0）修改，使用或依赖了以下开源项目。
+各项目版权归其原作者所有，具体条款以各项目仓库中的许可证文件为准。
+
+Kotlin / kotlinx.coroutines / kotlinx.serialization / kotlinx.datetime
+    Apache License 2.0
+AndroidX（Core、Lifecycle、Activity、Compose、Material3、Room、Paging、DataStore、WorkManager、Navigation3 等）
+    Apache License 2.0
+Jetpack Compose / Material3
+    Apache License 2.0
+Koin
+    Apache License 2.0
+OkHttp / Retrofit
+    Apache License 2.0
+Ktor
+    Apache License 2.0
+Coil
+    Apache License 2.0
+QuickJS-KT
+    MIT License
+Apache SSHD
+    Apache License 2.0
+BouncyCastle
+    MIT License
+jsoup
+    MIT License
+zxing
+    Apache License 2.0
+java-diff-utils
+    Apache License 2.0
+SnakeYAML
+    Apache License 2.0
+Pebble Templates
+    BSD 3-Clause License
+Requery SQLite / sqlite-android
+    Apache License 2.0
+MCP4K
+    Apache License 2.0
+hugeicons-compose
+    MIT License
+bettertext
+    Apache License 2.0
+image-viewer (jvziyaoyao)
+    Apache License 2.0
+reorderable (sh.calvin.reorderable)
+    Apache License 2.0
+Haze (dev.chrisbanes.haze)
+    Apache License 2.0
+Firebase Analytics / Crashlytics
+    Apache License 2.0（Google 服务条款）
+Termux terminal-emulator
+    Apache License 2.0
+Metadata Extractor
+    Apache License 2.0
+React / React Router / Radix UI / KaTeX / highlight.js 等 Web 端依赖
+    MIT License / BSD License

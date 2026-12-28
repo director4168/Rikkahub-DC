@@ -1,3 +1,7 @@
+/**
+ * Original work Copyright (c) rikkahub
+ * Modified work Copyright (c) 2026  director_Carter
+ */
 package me.rerere.ai.ui
 
 import kotlinx.datetime.LocalDateTime
@@ -39,6 +43,9 @@ data class UIMessage(
     // 请求期间生成的内部消息；该标记仅在内存中使用
     @Transient
     val isSynthetic: Boolean = false,
+    // 群聊里这条消息由哪个智能体生成，普通对话为空
+    val agentId: Uuid? = null,
+    val agentName: String? = null,
 ) {
     fun summaryAsText(maxLength: Int = Int.MAX_VALUE): String {
         val text = "[${role.name}]: " + parts.joinToString(separator = "\n") { part ->

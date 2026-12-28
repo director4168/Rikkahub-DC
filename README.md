@@ -1,102 +1,104 @@
 <div align="center">
-  <img src="docs/icon.png" alt="App Icon" width="100" />
-  <h1>RikkaHub</h1>
 
-A native Android LLM chat client that supports switching between different providers for
-conversations 🤖💬
+<img src="docs/icon.png" alt="Rikkahub-DC" width="120" />
 
-Click to join our Discord server 👉 [【RikkaHub】](https://discord.gg/9weBqxe5c4)
+# Rikkahub-DC
 
-[简体中文](README_ZH_CN.md) | [繁體中文](README_ZH_TW.md) | English
+原生Android LLM聊天客户端，核心改动是**多Agent群聊**
+
+[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2026.12-4285F4.svg)](https://developer.android.com/jetpack/compose)
+[![minSdk](https://img.shields.io/badge/minSdk-26-7B61FF.svg)](https://developer.android.com/about/versions/oreo)
+[![targetSdk](https://img.shields.io/badge/targetSdk-37-7B61FF.svg)](https://developer.android.com/about/versions/17)
+
+Fork自[rikkahub/rikkahub](https://github.com/rikkahub/rikkahub)，兼容导入rikkahub备份文件
+
 </div>
+
+---
+
+## 功能截图
+
+<table>
+<tr>
+<td align="center"><img src="docs/img/dc/group-chat.jpg" width="260" /><br/><b>多 Agent 群聊</b></td>
+<td align="center"><img src="docs/img/dc/new-group.jpg" width="260" /><br/><b>新建群聊</b></td>
+<td align="center"><img src="docs/img/dc/group-tasks.jpg" width="260" /><br/><b>任务管理</b></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/img/dc/group-agents.jpg" width="260" /><br/><b>群聊 Agents 管理</b></td>
+<td align="center"><img src="docs/img/dc/group-prompts.jpg" width="260" /><br/><b>群聊提示词</b></td>
+<td align="center"><img src="docs/img/dc/about.jpg" width="260" /><br/><b>关于与反馈</b></td>
+</tr>
+</table>
+
+---
+
+## Rikkahub 是什么
+
+Rikkahub是一个原生Android LLM聊天客户端，支持在对话中切换不同 AI 服务商和模型。主要能力：
+
+- 多服务商：OpenAI、Claude、Gemini 等
+- 工具调用、MCP、Skills
+- 本地 proot 工作区与终端
+- 手机操作（Phone Use）
+- 图片 / 视频生成
+- 搜索、记忆、Web 端访问
+- Markdown / 公式 / 表格 / Mermaid 渲染
+- AI 翻译
+
+## 此fork新增的功能
+
+### 多Agent群聊
+
+| 功能 | 说明 |
+|------|------|
+| 新建群聊 | 选主 Agent（必选）、审查 Agent（可选）和多个子 Agent，成员可以是模型或现有助手 |
+| 工作流 | 主 Agent 制定工作规划 → 用户确认或修改规划 → 子 Agent 并行执行 → 主 Agent 检查结果并可按需要求返工 → 主 Agent 汇总回复 |
+| 工具 | `assign_task` 分配任务、`pause_agent` 暂停子 Agent；需要审批的工具由审批 Agent（审查 Agent，没有则主 Agent）自动审批 |
+| 独立模式 | 没有子 Agent 时由主 Agent 自己制定规划、工作、审批 |
+| 规划确认 | 可修改规划、跳过任务、查看和编辑任务列表；任务页支持拖动排序、编辑内容、跳过、手动追加任务和执行 |
+| 失败重试 | 执行失败的任务保留，可用 `/retry` 重试，`/tasks` 管理任务 |
+| `/` 命令 | `/stop`、`/plan`、`/clear`、`/retry`、`/tasks`、`/pause 成员`、`/resume 成员` |
+| Agents 管理 | 启用 / 停用、暂停 / 恢复、编辑成员；工作区默认跟随主 Agent |
+| 群聊模板 | 保存、重命名、删除 |
+| 群聊提示词 | 主 / 子 / 审查 Agent 共 8 项提示词可在设置中修改，支持 `{{self}}`、`{{members}}` 等变量 |
+| 界面 | 子 Agent 工作过程折叠卡片（运行中 spinner、完成/失败标记、耗时与用量、折叠状态持久化），顶栏显示阶段和运行中人数，会话列表有群聊图标，全局搜索带群聊角色标签 |
+
+### 其它改动
+
+- 长会话标题改为跑马灯滚动
+- 工作区 `@` 文件补全索引全局缓存，文件变更后自动失效
+- 移除关于页彩蛋音效
+- ……
+
+---
+
+## 反馈与联系
+
+- GitHub Issues
+  1. **本项目**：[director4168/rikkahub/issues](https://github.com/director4168/rikkahub/issues)
+  2. **原始项目**：[rikkahub/rikkahub/issues](https://github.com/rikkahub/rikkahub/issues)
+
+> [!NOTE]
+> 非此Fork新增功能的Bug（即**原始项目的问题**），推荐向原始项目提交issue
+
+- 哔哩哔哩：[director_Carter](https://b23.tv/tk7CcWA)
+- MT 论坛：[director_mark](https://bbs.binmt.cc/home.php?mod=space&uid=134138&do=profile&mobile=2)
+- 邮箱：[director4168@163.com](mailto:director4168@163.com)
+- QQ：[2705722903](mqqapi://card/show_pslcard?src_type=internal&version=1&uin=2705722903&card_type=person&source=qrcode)
+
+<a name="Reward"></a>
+## 打赏
+
+如果本项目对你有帮助，可以通过下方二维码赞助我以维持后续开发：
 
 <div align="center">
-  <img src="docs/img/poster.png" alt="RikkaHub" width="800" />
+  <img src="https://director4168.page.gd/DSM.png" alt="Rikkahub-DC 打赏二维码" width="360" />
 </div>
 
-## 🚀 Download
+---
 
-🔗 [Download from Website](https://rikka-ai.com/download) (Recommended)
+## License
 
-🔗 [Download from Google Play](https://play.google.com/store/apps/details?id=me.rerere.rikkahub)
-
-> [!WARNING]
-> There are many forked versions of RikkaHub. Issues with forks are unrelated to RikkaHub, so please use forks with caution to avoid privacy leaks or excessive permission requests.
-
-> <a href="https://sub2api.sin.fan/?utm_source=github&utm_medium=sponsor&utm_campaign=rikkahub"><img src="docs/sponsors/miyu.png" alt="MIYU's AI" width="20" /></a> <b><a href="https://sub2api.sin.fan/?utm_source=github&utm_medium=sponsor&utm_campaign=rikkahub">MIYU's AI</a></b> · <sub>Sponsor</sub><br />
-> <sub><b>0.04 倍率不降智 GPT</b>，<b>0.65 倍率满血 CC Max</b>，散客可用。注册可申请试用额度 👉 <a href="https://sub2api.sin.fan/?utm_source=github&utm_medium=sponsor&utm_campaign=rikkahub">立即体验</a></sub>
-
-## 💖 Sponsors
-
-| Sponsor | Description |
-|:---:|:---|
-| <img src="docs/sponsors/yuncai.png" alt="云彩 AI" width="120" /><br /><b><a href="https://yuncaiapi.com/sign-up?utm_source=rik">云彩 AI☁️</a></b> | <b>云彩 AI — 让每一次心动，都在云彩相逢</b><br />站内主打 <b>AI RP（AI 角色扮演）</b>，稳定提供 <b>Claude、Gemini</b>，更有<b>自部署 DeepSeek 毫无限制</b>，畅聊无阻！价格实惠，<b>入站即送免费额度</b> 👉 <a href="https://yuncaiapi.com/sign-up?utm_source=rik">点击立即体验</a> |
-| <img src="docs/sponsors/cheapai.png" alt="CheapAI" width="50" /><br /><b><a href="https://cheapai.plus/sign-up?utm_source=rik">CheapAI💸</a></b> | <b>CheapAI — 人如其名，把 API 价格打下来</b><br />独创<b>动态倍率</b>机制，随号池实时调价，花更少的钱跑更多 Token。预算有限直接冲高折扣的<b>跌破底价</b>；需要高稳也有<b>Pro / 官 Key 分组</b>可选，支持多种便捷支付 👉 <a href="https://cheapai.plus/sign-up?utm_source=rik">立马省钱</a> |
-| <img src="docs/sponsors/sta1n.png" alt="STA1N API" width="50" /><br /><b><a href="https://sta1n.ai">STA1N API🍪</a></b> | 感谢<a href="https://sta1n.ai">STA1N API</a>对本项目的赞助！STA1N API 是一家专注于 RP（角色扮演）的 API 提供商。 |
-| <img src="docs/sponsors/api-mart.png" alt="APIMart" width="50" /><br /><b><a href="https://go.apimart.ai/gh-rikkahub">APIMart</a></b> | Thanks to APIMart for sponsoring this project! APIMart is a low-cost API platform for AI image & video generation — GPT-Image-2 from $0.006/image, 160+ images per dollar. One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts, switch models without changing code. Pay-as-you-go with no monthly fee — <a href="https://go.apimart.ai/gh-rikkahub">sign up here</a> to get started. |
-| <img src="docs/sponsors/naapi.png" alt="NaAPI 钠API" width="50" /><br /><b><a href="https://naapi.cc/register?aff=rikkahub">NaAPI 钠API</a></b> | 感谢<a href="https://naapi.cc/register?aff=rikkahub">NaAPI</a>（naapi.cc）对本项目的赞助！NaAPI 是一个兼容 OpenAI 的 LLM 网关，以优惠价格稳定提供 OpenAI、Anthropic、Google 等厂商的 300+ 款模型。只需一个 Base URL 和一个 Key 即可接入；多线路冗余、自动故障切换，长链路 SSE 不中断；严格按量付费，充值 1:1，无需订阅，无隐藏加价。 |
-| <img src="docs/sponsors/maru.png" alt="MaruCode" width="50" /><br /><b><a href="https://api.muteki.site/register?aff=Rikkahub&promo=Rikkahub">MaruCode</a></b> | <b><a href="https://api.muteki.site/register?aff=Rikkahub&promo=Rikkahub">MaruCode</a></b> 是一家偶尔做做慈善的小破站 API，自营号池，主要提供 Codex、Claude Code、GPT Image 等主流模型，支持 Websocket 协议，明码标价(Codex 0.25x, CC 1.5x)，透明汇率(1:1)，<a href="https://api.muteki.site/register?aff=Rikkahub&promo=Rikkahub">新用户注册送 2 刀</a>。<a href="https://images-2.muteki.site">生图工作台🖼️</a> |
-
-## ✨ Features
-
-- 🎨 Material 3 Expressive design
-- 📦 Workspace: a proot-based Linux agent environment
-- 📱 Phone Use: let the AI operate your phone
-- 🎬 Media generation (image and video)
-- 🔄 Multiple AI Provider Support: custom API / URL / models (all OpenAI, Google, Anthropic compatible api)
-- 🖥️ Web access for multi-platform use
-- 🛠️ MCP and Skills support
-- 📝 Markdown Rendering (with code highlighting, Latex formulas, tables, Mermaid)
-- 🔍 Search capabilities (Exa, Tavily, Zhipu, LinkUp, Brave, Perplexity, etc.)
-- 🧩 Prompt variables (model name, time, etc.)
-- 🤳 QR code export and import for providers
-- 🤖 Agent customization
-- 🧠 File-based memory
-- 📝 AI Translation
-- 🌐 Custom HTTP request headers and request bodies
-- 💌 Silly Tavern character card import
-
-## ✨ Development
-
-> [!IMPORTANT]
-> This project does not accept pull requests (PRs).
-
-This project is developed using [Android Studio](https://developer.android.com/studio).
-
-Technology stack documentation:
-
-- [Kotlin](https://kotlinlang.org/) (Development language)
-- [Koin](https://insert-koin.io/) (Dependency Injection)
-- [Jetpack Compose](https://developer.android.com/jetpack/compose) (UI framework)
-- [DataStore](https://developer.android.com/topic/libraries/architecture/datastore) (Preference data
-  storage)
-- [Room](https://developer.android.com/training/data-storage/room) (Database)
-- [Coil](https://coil-kt.github.io/coil/) (Image loading)
-- [Material 3 Expressive](https://m3.material.io/) (UI design)
-- [Navigation 3](https://developer.android.com/guide/navigation/navigation-3) (Navigation)
-- [Okhttp](https://square.github.io/okhttp/) (HTTP client)
-- [kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization) (JSON serialization)
-
-> [!TIP]
-> You need a `google-services.json` file at `app` folder to build the app.
-
-## 💰 Donate
-
-* [Ko-fi](https://ko-fi.com/reovodev)
-* [爱发电](https://afdian.com/a/reovo)
-
-## ⭐ Star History
-
-If you like this project, please give it a star ⭐
-
-<a href="https://www.star-history.com/?type=date&repos=re-ovo%2Frikkahub">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=re-ovo/rikkahub&type=date&theme=dark&legend=top-left&sealed_token=qSytWeq7LkzQQViTjK0MYlvvA_qkfuwjOxOqgbRpLUZZwok5rO6LXhpVL7Mq-q3o89BfKpzE7g66BCy18H6eiqTsD8czD0J-HejLqmHy-npcvCTHu11wZw" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=re-ovo/rikkahub&type=date&legend=top-left&sealed_token=qSytWeq7LkzQQViTjK0MYlvvA_qkfuwjOxOqgbRpLUZZwok5rO6LXhpVL7Mq-q3o89BfKpzE7g66BCy18H6eiqTsD8czD0J-HejLqmHy-npcvCTHu11wZw" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=re-ovo/rikkahub&type=date&legend=top-left&sealed_token=qSytWeq7LkzQQViTjK0MYlvvA_qkfuwjOxOqgbRpLUZZwok5rO6LXhpVL7Mq-q3o89BfKpzE7g66BCy18H6eiqTsD8czD0J-HejLqmHy-npcvCTHu11wZw" />
- </picture>
-</a>
-
-## 📄 License
-
-This project is licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
+[AGPL-3.0](LICENSE)

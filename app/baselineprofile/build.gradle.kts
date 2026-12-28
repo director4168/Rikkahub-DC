@@ -1,3 +1,7 @@
+/**
+ * Original work Copyright (c) rikkahub
+ * Modified work Copyright (c) 2026  director_Carter
+ */
 plugins {
     alias(libs.plugins.android.test)
     alias(libs.plugins.baselineprofile)
@@ -5,11 +9,8 @@ plugins {
 
 android {
     namespace = "me.rerere.baselineprofile"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 36
+    buildToolsVersion = "36.0.0"
 
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -18,7 +19,7 @@ android {
 
     defaultConfig {
         minSdk = 28
-        targetSdk = 36
+        targetSdk = 35
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 

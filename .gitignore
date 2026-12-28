@@ -10,4 +10,8 @@
 local.properties
 .cursor
 .history
-.kotlin
+.kotlin/keystore
+/app/google-services.json
+
+/keystore
+/build-outputs

@@ -1,3 +1,7 @@
+/**
+ * Original work Copyright (c) rikkahub
+ * Modified work Copyright (c) 2026  director_Carter
+ */
 import org.apache.tools.ant.taskdefs.condition.Os
 
 plugins {
@@ -34,7 +38,7 @@ val buildWebUi = tasks.register<Exec>("buildWebUi") {
 }
 
 android {
-    namespace = "me.rerere.rikkahub.web"
+    namespace = "com.re.rikkahub.DCarter.web"
 
     defaultConfig {
         minSdk = 24

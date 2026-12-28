@@ -7,7 +7,7 @@
   <string name="about_page_version">الإصدار</string>
   <string name="about_page_website">الموقع الإلكتروني</string>
   <string name="add">إضافة</string>
-  <string name="app_name">RikkaHub</string>
+  <string name="app_name">Rikkahub-DC</string>
   <string name="asr_button_content_description">التعرف على الكلام</string>
   <string name="asr_button_stop">إيقاف</string>
   <string name="assistant_detail_basic_desc">ضبط الاسم والصورة الرمزية والنموذج والمعلمات</string>
@@ -390,10 +390,6 @@
   <string name="deep_thinking">التفكير العميق</string>
   <string name="deep_thinking_seconds">فكّر لمدة %1$.1f ثانية</string>
   <string name="delete">حذف</string>
-  <string name="donate_page_afdian_desc">للمستخدمين في الصين 🇨🇳</string>
-  <string name="donate_page_donation_methods">طرق التبرع</string>
-  <string name="donate_page_kofi_desc">للمستخدمين حول العالم</string>
-  <string name="donate_page_sponsor_list">قائمة الرعاة</string>
   <string name="donate_page_title">تبرع</string>
   <string name="edit">تعديل</string>
   <string name="editing">جارٍ التعديل</string>

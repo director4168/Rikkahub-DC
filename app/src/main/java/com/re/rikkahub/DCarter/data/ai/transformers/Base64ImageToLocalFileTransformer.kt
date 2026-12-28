@@ -1,0 +1,21 @@
+/**
+ * Original work Copyright (c) rikkahub
+ * Modified work Copyright (c) 2026  director_Carter
+ */
+package com.re.rikkahub.DCarter.data.ai.transformers
+
+import me.rerere.ai.ui.UIMessage
+import com.re.rikkahub.DCarter.data.files.FilesManager
+import org.koin.java.KoinJavaComponent.getKoin
+
+object Base64ImageToLocalFileTransformer : OutputMessageTransformer {
+    override suspend fun onGenerationFinish(
+        ctx: TransformerContext,
+        messages: List<UIMessage>,
+    ): List<UIMessage> {
+        val filesManager = getKoin().get<FilesManager>()
+        return messages.map { message ->
+            filesManager.convertBase64ImagePartToLocalFile(message)
+        }
+    }
+}

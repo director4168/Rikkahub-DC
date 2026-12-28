@@ -1,3 +1,7 @@
+/**
+ * Original work Copyright (c) rikkahub
+ * Modified work Copyright (c) 2026  director_Carter
+ */
 import com.android.build.api.dsl.Packaging
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
@@ -15,19 +19,21 @@ plugins {
 }
 
 android {
-    namespace = "me.rerere.rikkahub"
+    namespace = "com.re.rikkahub.DCarter"
     compileSdk {
         version = release(37) {
             minorApiLevel = 2
         }
     }
+    buildToolsVersion = "36.0.0"
+    ndkVersion = "30.0.14904198"
 
     defaultConfig {
-        applicationId = "me.rerere.rikkahub"
+        applicationId = "com.re.rikkahub.DCarter"
         minSdk = 26
-        targetSdk = 37
-        versionCode = 203
-        versionName = "3.4.1"
+        targetSdk = 35
+        versionCode = 261228002
+        versionName = "2.5.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
